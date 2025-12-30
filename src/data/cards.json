@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "img": "https://picsum.photos/300/200?random=1",
+    "name": "Midnight Whispers of Forgotten Stars",
+    "author": "Azhan",
+    "views": 256,
+    "graph": "22%"
+  },
+  {
+    "id": 2,
+    "img": "https://picsum.photos/300/200?random=2",
+    "name": "Silent Rivers in the Desert",
+    "author": "Azhan",
+    "views": 312,
+    "graph": "45%"
+  },
+  {
+    "id": 3,
+    "img": "https://picsum.photos/300/200?random=3",
+    "name": "Echoes from a Distant Mountain",
+    "author": "Azhan",
+    "views": 189,
+    "graph": "-12%"
+  },
+  {
+    "id": 4,
+    "img": "https://picsum.photos/300/200?random=4",
+    "name": "Dancing Shadows on Moonlit Waters",
+    "author": "Azhan",
+    "views": 421,
+    "graph": "67%"
+  },
+  {
+    "id": 5,
+    "img": "https://picsum.photos/300/200?random=5",
+    "name": "The Last Sunset of Summer",
+    "author": "Azhan",
+    "views": 256,
+    "graph": "33%"
+  },
+  {
+    "id": 6,
+    "img": "https://picsum.photos/300/200?random=6",
+    "name": "Whispers from the Ancient Forest",
+    "author": "Azhan",
+    "views": 278,
+    "graph": "18%"
+  },
+  {
+    "id": 7,
+    "img": "https://picsum.photos/300/200?random=7",
+    "name": "Secrets of the Ocean Depths",
+    "author": "Azhan",
+    "views": 389,
+    "graph": "52%"
+  },
+  {
+    "id": 8,
+    "img": "https://picsum.photos/300/200?random=8",
+    "name": "Golden Leaves in Autumn Wind",
+    "author": "Azhan",
+    "views": 245,
+    "graph": "-5%"
+  },
+  {
+    "id": 9,
+    "img": "https://picsum.photos/300/200?random=9",
+    "name": "Beyond the Horizon of Dreams",
+    "author": "Azhan",
+    "views": 512,
+    "graph": "78%"
+  },
+  {
+    "id": 10,
+    "img": "https://picsum.photos/300/200?random=10",
+    "name": "Melodies of the Silent Night",
+    "author": "Azhan",
+    "views": 256,
+    "graph": "22%"
+  },
+  {
+    "id": 11,
+    "img": "https://picsum.photos/300/200?random=11",
+    "name": "Footprints on the Sandy Shore",
+    "author": "Azhan",
+    "views": 324,
+    "graph": "41%"
+  },
+  {
+    "id": 12,
+    "img": "https://picsum.photos/300/200?random=12",
+    "name": "The Hidden Valley of Wonders",
+    "author": "Azhan",
+    "views": 198,
+    "graph": "-8%"
+  },
+  {
+    "id": 13,
+    "img": "https://picsum.photos/300/200?random=13",
+    "name": "Crystal Dreams in Morning Dew",
+    "author": "Azhan",
+    "views": 456,
+    "graph": "62%"
+  },
+  {
+    "id": 14,
+    "img": "https://picsum.photos/300/200?random=14",
+    "name": "Wings of Fire in Darkness",
+    "author": "Azhan",
+    "views": 256,
+    "graph": "29%"
+  },
+  {
+    "id": 15,
+    "img": "https://picsum.photos/300/200?random=15",
+    "name": "Starlight Pathways to Eternity",
+    "author": "Azhan",
+    "views": 267,
+    "graph": "14%"
+  },
+  {
+    "id": 16,
+    "img": "https://picsum.photos/300/200?random=16",
+    "name": "The Lonely Mountain's Last Song",
+    "author": "Azhan",
+    "views": 378,
+    "graph": "55%"
+  },
+  {
+    "id": 17,
+    "img": "https://picsum.photos/300/200?random=17",
+    "name": "Raindrops on Old Window Panes",
+    "author": "Azhan",
+    "views": 231,
+    "graph": "-3%"
+  },
+  {
+    "id": 18,
+    "img": "https://picsum.photos/300/200?random=18",
+    "name": "Journey Through Time and Space",
+    "author": "Azhan",
+    "views": 498,
+    "graph": "71%"
+  },
+  {
+    "id": 19,
+    "img": "https://picsum.photos/300/200?random=19",
+    "name": "Silent Conversations with Moon",
+    "author": "Azhan",
+    "views": 256,
+    "graph": "25%"
+  },
+  {
+    "id": 20,
+    "img": "https://picsum.photos/300/200?random=20",
+    "name": "The Forgotten Language of Birds",
+    "author": "Azhan",
+    "views": 289,
+    "graph": "37%"
+  }
+]

@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root {
+  --bg:#ffffff;
+  --border:#6C6C6C;
+  --main-heading-gradient: linear-gradient(to right, #000000, #2D2D2D);
+  --button-text:#FFFFFF;
+  --text-black:#000000;
+  --filter-border:rgba(0, 0, 0, 0.2);
+  --button-background:#0B0B0B;
+  --text-primary: 226 232 240;
+  --text-secondary: 148 163 184;
+  --bg-primary: 2 6 23;
+  --bg-card: 15 23 42;
+  --font-family: "Urbanist", sans-serif;
+}
+.dark {
+  --bg: #141414;
+  --border:#6C6C6C;
+  --main-heading-gradient: linear-gradient(to right, #FFFFFF, #999999);
+  --button-text:#0C0C0C;
+  --text-white:#ffffff;
+  --filter-border:rgba(228, 228, 228, 0.2);
+  --button-background:#FFFFFF;
+  --text-primary: 15 23 42;
+  --text-secondary: 71 85 105;
+  --bg-primary: 255 255 255;
+  --bg-card: 241 245 249;
+  --font-family: "Urbanist", sans-serif;
+}
+
+.urban{
+  font-family: "Urbanist", sans-serif;
+}
+
+.gradient-heading {
+  background: var(--main-heading-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
