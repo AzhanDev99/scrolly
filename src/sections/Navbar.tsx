@@ -12,7 +12,7 @@ const Navbar = ({}: Props) => {
   const isDark = theme === "dark";
   return (
 <>
-<div className='w-full px-8 flex justify-between border-b border-(--border) bg-(--bg)'>
+<div className='w-full px-10   flex justify-between border-b border-(--border) bg-(--bg)'>
     <img className="w-[50%] sm:w-[15%]"   src={isDark ? logo : lightthemelogo} alt="Logo" />
     <button onClick={toggleTheme}>
     <img className="w-6 sm:w-8" src={isDark ?  themechanger : lightthemeicon} alt="Theme Icon Changer" />
